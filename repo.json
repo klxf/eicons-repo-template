@@ -1,0 +1,21 @@
+{
+  "name": "eiocns-repo-template",
+  "uuid": "e13923b0e90c4f0780c3463dbf2b79b7",
+  "displayName": "eIcons 图标库模板",
+  "description": "Easy Icons 扩展的图标库模板",
+  "homepage": "https://github.com/klxf/eicons-repo-template",
+  "version": "1.0.0",
+  "publisher": "klxf",
+  "formatVersion": 1,
+  "license": "Unlicense",
+  "baseURL": "https://raw.githubusercontent.com/klxf/eicons-repo-template/refs/heads/master/icons",
+  "icons": [
+    {
+      "id": "icon_1",
+      "uri": "/icon_1.svg",
+      "title": "示例图标",
+      "description": "example icon",
+      "type": "svg"
+    }
+  ]
+}
